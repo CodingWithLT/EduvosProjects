@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<staff>
+    <employee id="E01">
+        <firstname>Stu</firstname>
+        <lastname>Price</lastname>
+        <role>Dentist</role>
+        <salary>100000</salary>
+    </employee>
+    <employee id="E02">
+        <firstname>Alan</firstname>
+        <lastname>Garner</lastname>
+        <role>Pet Sitter</role>
+        <salary>40000</salary>
+    </employee>
+    <employee id="E03">
+        <firstname>Doug</firstname>
+        <lastname>Billings</lastname>
+        <role>Humanities Manager</role>
+        <salary>80000</salary>
+    </employee>
+    <employee id="E04">
+        <firstname>Leslie</firstname>
+        <lastname>Chow</lastname>
+        <role>Club Promoter</role>
+        <salary>75000</salary>
+    </employee>
+</staff>
